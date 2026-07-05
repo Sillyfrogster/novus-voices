@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "kokoro-en-v1",
+      "name": "Kokoro English",
+      "engine": "kokoro",
+      "language": "en-US",
+      "description": "Near-human English narration. Wants a reasonably modern CPU.",
+      "voices": [
+        {
+          "id": "af_heart",
+          "name": "Heart \u2014 American, female"
+        },
+        {
+          "id": "am_michael",
+          "name": "Michael \u2014 American, male"
+        }
+      ],
+      "sizeBytes": 64009923,
+      "url": "https://github.com/Sillyfrogster/novus-voices/releases/download/v1/kokoro-en-v1.zip",
+      "sha256": "8cf151ce5604a212407e5dabb69c7cfd8efe99a48ca1849f210be7a4597ba107",
+      "license": "Apache-2.0",
+      "wordTimings": true,
+      "tier": "premium"
+    }
+  ]
+}
